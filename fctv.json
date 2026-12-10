@@ -4,15 +4,7 @@
   "groups": [
     {
       "name": "FCTV / Riverlanes ⚽",
-      "stations": [
-        {
-          "name": "Directo FCTV #1",
-          "image": "",
-          "url": "https://www.fctv33.com/",
-          "isEmbed": "true",
-          "referer": "https://www.fctv33.com/"
-        }
-      ]
+      "stations": []
     }
   ]
 }
